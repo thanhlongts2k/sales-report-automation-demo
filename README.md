@@ -61,21 +61,6 @@ Demo này tương ứng với 3 gói dịch vụ automation của Louis:
 
 Quy trình: trao đổi 30 phút → báo giá → chạy thử 3–5 sáng trên môi trường test của khách → bàn giao. Không nhận job trùng với dữ liệu hay hệ thống của công ty anh đang làm, và không dùng dữ liệu thật của khách cũ cho khách mới.
 
-## Đẩy lên GitHub (dành cho Louis)
-
-```bash
-cd automation-demo
-git init
-git add .
-git commit -m "feat: demo bao cao ban hang + nhac no (du lieu gia)"
-git branch -M main
-git remote add origin https://github.com/thanhlongts2k/sales-report-automation-demo.git
-git push -u origin main
-```
-
-(Tạo repo `sales-report-automation-demo` trên GitHub trước, để ở chế độ Public để khách xem được.)
-
----
 
 ## English summary
 
